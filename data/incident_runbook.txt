@@ -1,0 +1,60 @@
+Incident Response Runbook
+
+1. Login Issues
+
+Symptoms: Users cannot log in or receive authentication errors.
+
+Possible causes:
+
+- Incorrect credentials
+- Expired user session
+- Authentication service unavailable
+
+Resolution steps:
+
+1. Verify the user's account status.
+2. Check authentication service availability.
+3. Ask the user to retry after clearing the session.
+4. If the issue persists, escalate to the identity support team.
+
+2. Database Connection Issues
+
+Symptoms: The application cannot connect to the database.
+
+Possible causes:
+
+- Database service unavailable
+- Incorrect connection configuration
+- Network connectivity problems
+
+Resolution steps:
+
+1. Check database service health.
+2. Verify host, port, and database name.
+3. Test network connectivity between the application and database.
+4. Escalate persistent failures to the database support team.
+
+3. Network Outages
+
+Symptoms: Multiple users cannot access the application.
+
+Possible causes:
+
+- Network interruption
+- Firewall configuration issue
+- Network infrastructure failure
+
+Resolution steps:
+
+1. Confirm the scope of the outage.
+2. Check network monitoring alerts.
+3. Verify firewall and connectivity status.
+4. Escalate infrastructure failures to the network operations team.
+
+4. Incident Priority Guidelines
+
+High: Critical service disruption affecting important business operations.
+
+Medium: Partial service degradation with a workaround available.
+
+Low: Minor issue with limited business impact.

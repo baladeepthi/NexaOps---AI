@@ -1,0 +1,47 @@
+title,description,priority
+Database server down,Production database is unavailable,High
+Payment system failure,All customer payments are failing,High
+Network outage,Multiple users cannot access the application,High
+Application login failure,All employees are unable to login,High
+Database connection timeout,Application database connection is slow,Medium
+API response delay,API requests are taking longer to generate,Medium
+Intermittent network issue,Some users experience connectivity problems,Medium
+Report generation delay,Reports are taking extra time to generate,Medium
+Password reset request,One user needs a password reset,Low
+Minor UI issue,Button alignment is incorrect,Low
+Single user access issue,One user cannot access a page,Low
+Profile update request,User requests a profile information change,Low
+Server CPU utilization critical,Production server CPU usage reached 98 percent,High
+Data center power failure,Entire production environment is unavailable,High
+Security breach detected,Unauthorized access detected on production server,High
+Payment gateway unavailable,All payment transactions are failing,High
+Production database corrupted,Customer transaction records cannot be accessed,High
+Critical API failure,Core business API is completely unavailable,High
+Slow database queries,Database queries are taking longer than usual,Medium
+Email notification delay,Users receive notifications after a delay,Medium
+Application performance degraded,Application response time has increased,Medium
+Intermittent login failure,Some employees experience login failures,Medium
+File upload failure,Users occasionally cannot upload documents,Medium
+Scheduled job delayed,Background processing is running behind schedule,Medium
+Update profile picture,One user wants to change their profile picture,Low
+Request application access,One employee requests access to a standard module,Low
+Typographical error,Minor spelling mistake on a dashboard,Low
+Password change request,One employee wants to change their password,Low
+Display preference update,One user requests a theme change,Low
+User information correction,One employee requests a name correction,Low
+Database query performance issue,Some database queries are slower during peak hours,Medium
+Application response slowdown,Application response time increased slightly for several users,Medium
+API intermittent timeout,Some API requests occasionally time out,Medium
+Memory utilization warning,Application memory usage is consistently above normal levels,Medium
+Network packet loss,Intermittent packet loss affects some users,Medium
+Report processing delay,Monthly reports take longer than expected to process,Medium
+Backup job delayed,The scheduled backup completed later than expected,Medium
+Authentication service slowdown,Login requests are processing slowly for some employees,Medium
+Storage capacity warning,Disk space usage has reached 80 percent,Medium
+Message queue backlog,Background messages are waiting longer than usual for processing,Medium
+Organization-wide authentication outage,All employees across the organization are unable to log in,High
+Enterprise login service unavailable,No users can authenticate to production applications,High
+Critical identity provider failure,Authentication is unavailable across all business units,High
+Intermittent employee login failures,Several employees experience occasional login failures,Medium
+Authentication latency issue,Multiple employees experience slower login responses,Medium
+Single employee login assistance,One employee needs help accessing their account,Low

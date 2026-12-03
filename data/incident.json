@@ -1,0 +1,6 @@
+{
+    "incident_id" : "INC001",
+    "title" : "Login issue",
+    "priority" : "High",
+    "status": "Open"
+}

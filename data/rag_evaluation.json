@@ -1,0 +1,34 @@
+[
+    {
+        "question": "Users cannot log in and receive authentication errors. How can this be resolved?",
+        "expected_chunk_ids": [1]
+    },
+    {
+        "question": "What should be checked when employees experience login failures?",
+        "expected_chunk_ids": [1]
+    },
+    {
+        "question": "The application cannot connect to the database. What troubleshooting steps should be followed?",
+        "expected_chunk_ids": [2]
+    },
+    {
+        "question": "How do we troubleshoot database connectivity problems?",
+        "expected_chunk_ids": [2]
+    },
+    {
+        "question": "Multiple users cannot access the application. How should a network outage be investigated?",
+        "expected_chunk_ids": [3]
+    },
+    {
+        "question": "What should the team check when network connectivity fails?",
+        "expected_chunk_ids": [3]
+    },
+    {
+        "question": "What defines a high-priority incident?",
+        "expected_chunk_ids": [4]
+    },
+    {
+        "question": "How are High, Medium, and Low incident priorities classified?",
+        "expected_chunk_ids": [4]
+    }
+]
